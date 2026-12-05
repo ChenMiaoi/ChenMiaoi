@@ -48,5 +48,3 @@
 </div>
 
 </div>
-
-Apache Doris Community Badge
